@@ -1,0 +1,245 @@
+Day 01: Introduction to Automotive Cybersecurity
+
+
+Researcher: Odesanmi Olumide
+
+Date: 14 December 2026
+
+Research Area: Automotive Cybersecurity Fundamentals
+
+
+## 1. Research Objectives
+
+
+
+
+Understand the meaning of automotive cybersecurity.
+
+
+Explore how modern vehicles use computing and communication systems.
+
+
+Identify common automotive attack surfaces.
+
+
+Understand why cybersecurity is important to vehicle safety.
+
+
+
+
+# 2. What Is Automotive Cybersecurity?
+
+
+Automotive cybersecurity is the practice of protecting vehicle electronics, embedded software, communication networks and connected services against unauthorized access, manipulation and cyber threats.
+
+
+Modern vehicles are no longer purely mechanical machines. They contain interconnected computer systems responsible for controlling and monitoring different vehicle functions.
+
+
+These systems introduce cybersecurity risks that must be identified, assessed and managed.
+
+
+# 3. Understanding Electronic Control Units (ECUs)
+
+
+An Electronic Control Unit (ECU) is an embedded computer responsible for managing specific vehicle functions.
+
+
+Examples include:
+
+
+
+
+📍 Engine Control Module (ECM)
+
+
+📍 Transmission Control Module (TCM)
+
+
+📍 Anti-lock Braking System (ABS) controller
+
+
+📍 Airbag Control Module
+
+
+📍 Body Control Module (BCM)
+
+
+
+
+ECUs communicate with other vehicle components through communication networks.
+
+
+# 4. Common Automotive Attack Surfaces
+
+
+An attack surface refers to the interfaces through which an attacker might attempt to interact with a system.
+
+
+Examples include:
+
+
+
+
+Component
+Potential Security Concern
+
+
+
+
+🏷 Bluetooth
+Unauthorized connections
+
+
+🏷 Wi-Fi
+Network access risks
+
+
+🏷 GPS
+Location data manipulation or privacy exposure
+
+
+🏷 Infotainment
+Software vulnerabilities
+
+
+🏷 CAN Bus
+Unauthorized message injection
+
+
+🏷 OBD-II
+Unauthorized diagnostic access
+
+
+🏷 Cellular connectivity
+Remote access risks
+
+
+🏷 OTA updates
+Compromised software updates
+
+
+
+
+These are potential security concerns, not proof that a particular vehicle contains a vulnerability.
+
+
+# 5. Why Automotive Cybersecurity Matters
+
+
+Automotive cybersecurity is important because modern vehicles combine digital technology with physical systems.
+
+
+A cybersecurity incident may affect:
+
+
+
+
+✅️ Vehicle data confidentiality.
+
+
+✅️ Communication integrity.
+
+
+✅️ Availability of connected services.
+
+
+✅️ Vehicle functionality.
+
+
+✅️ Passenger and road-user safety.
+
+
+
+
+This makes automotive cybersecurity different from many conventional IT environments.
+
+
+# 6. Important Standards
+
+
+Three important frameworks to explore are:
+
+
+
+
+ISO/SAE 21434 – Road vehicles cybersecurity engineering.
+
+
+UNECE R155 – Vehicle cybersecurity management systems.
+
+
+UNECE R156 – Vehicle software update management systems.
+
+
+
+
+These frameworks help establish structured approaches to automotive cybersecurity risk management.
+
+
+# 7. Security Analyst Perspective
+
+
+A cybersecurity analyst should distinguish between:
+
+
+Attack Surface: An interface or component that could potentially be targeted.
+
+
+Potential Risk: A scenario in which a weakness could affect vehicle security or safety.
+
+
+Confirmed Vulnerability: A specific weakness supported by sufficient technical evidence.
+
+
+This distinction prevents analysts from exaggerating findings or reporting assumptions as confirmed security issues.
+
+
+# 8. Key Takeaways
+
+
+
+
+1. Modern vehicles contain interconnected computer systems.
+
+
+2. ECUs perform important vehicle control functions.
+
+
+3. Wireless connectivity and diagnostic interfaces introduce security considerations.
+
+
+4. Automotive cybersecurity has both digital and physical safety implications.
+
+
+5. Effective security requires risk assessment, secure design and continuous monitoring.
+
+
+
+
+# 9. References
+
+
+
+
+🔍 ISO/SAE 21434: https://www.iso.org/standard/70918.html
+
+
+🔍 NHTSA Automotive Cybersecurity Best Practices: https://www.nhtsa.gov/
+
+
+🔍 UNECE Vehicle Regulations: https://unece.org/transport/vehicle-regulations
+
+
+
+
+# 10. Next Research Topic
+
+
+🔸️ Day 02: Evolution of Modern Vehicles – From Mechanical Systems to Software-Defined Vehicles.
+
+
+
+Educational research documentation. No real-world vehicle testing or vulnerability validation was performed during this session.
+
+
